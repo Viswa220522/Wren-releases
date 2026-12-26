@@ -29,4 +29,4 @@ The models run on your own computer. You need no account, and what you say isn't
 
 Choose Wren in Windows' list of apps. It asks whether your notes and words shall stay.
 
-Wren is built on the work of others. Their names and licences are in the file `licences.txt` in Wren's folder.
+Wren is built on the work of others. Their names and licences are in the file `licences.txt` in Wren's folder. Made with [Slint](https://slint.dev). Powered by Moonshine AI.
