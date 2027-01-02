@@ -9,7 +9,7 @@ This is an early test version. It works well every day, but it still has faults.
 ## Start
 
 1. Open the file. It asks nothing and needs no administrator. The file isn't signed yet, so Windows may say "Windows protected your PC". Then click "More info" and "Run anyway".
-2. The first time, Wren downloads the model that hears you, and says how large it is. After that, dictation works without the internet.
+2. The first time, Wren asks which speech model you want, and says how large each one is. Once it is downloaded, dictation works without the internet.
 3. Hold **Ctrl + Win**, talk, and let go.
 
 You need Windows 10 or 11, 64-bit, and a microphone.
@@ -23,6 +23,7 @@ The models run on your own computer. You need no account, and what you say isn't
 - **English only.** Indian English works well.
 - **Please check names, numbers and dates** before you send something. Names get better if you add them to the dictionary.
 - **After a pause of about 15 seconds, a sentence can be missing** in rare cases. Please look over long texts.
+- **A very quiet whisper can be missing from the text.** Please look over whispered texts. We are working on it.
 - **It hasn't been tried on many computers yet.**
 
 ## Remove it
