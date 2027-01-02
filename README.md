@@ -23,7 +23,7 @@ The models run on your own computer. You need no account, and what you say isn't
 - **English only.** Indian English works well.
 - **Please check names, numbers and dates** before you send something. Names get better if you add them to the dictionary.
 - **After a pause of about 15 seconds, a sentence can be missing** in rare cases. Please look over long texts.
-- **A very quiet whisper can be missing from the text.** Please look over whispered texts. We are working on it.
+- **Whispering is still weak.** Whole sentences can be missing, and Wren doesn't always say so. Please look over whispered texts.
 - **It hasn't been tried on many computers yet.**
 
 ## Remove it
